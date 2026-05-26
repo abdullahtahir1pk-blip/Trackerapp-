@@ -1,0 +1,6 @@
+{
+  "name": "TaskStreak",
+  "description": "A modern, productivity-focused habit and task tracking app with streaks, statistics, and monthly calendar analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
